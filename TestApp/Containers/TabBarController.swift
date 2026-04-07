@@ -21,7 +21,7 @@ final class TabBarController: UITabBarController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-
+        view.backgroundColor = .black
         setupViewControllers()
         setupSystemTabBar()
         setupCustomBar()
