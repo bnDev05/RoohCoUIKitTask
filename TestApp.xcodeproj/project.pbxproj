@@ -1,0 +1,1258 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D11E03AC2D71EF090005FAAD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E03AB2D71EF090005FAAD /* AppDelegate.swift */; };
+		D11E03AE2D71EF090005FAAD /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E03AD2D71EF090005FAAD /* SceneDelegate.swift */; };
+		D11E03B02D71EF090005FAAD /* InitialVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E03AF2D71EF090005FAAD /* InitialVC.swift */; };
+		D11E03B32D71EF090005FAAD /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D11E03B12D71EF090005FAAD /* Main.storyboard */; };
+		D11E03B62D71EF090005FAAD /* TestApp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D11E03B42D71EF090005FAAD /* TestApp.xcdatamodeld */; };
+		D11E03B82D71EF0B0005FAAD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D11E03B72D71EF0B0005FAAD /* Assets.xcassets */; };
+		D11E03BB2D71EF0B0005FAAD /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D11E03B92D71EF0B0005FAAD /* LaunchScreen.storyboard */; };
+		D11E05242D7395470005FAAD /* SettingAccountVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05232D7395470005FAAD /* SettingAccountVC.swift */; };
+		D11E05382D744CC20005FAAD /* UserDataConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05372D744CC10005FAAD /* UserDataConfiguration.swift */; };
+		D11E053A2D7452370005FAAD /* HomeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05392D7452370005FAAD /* HomeVC.swift */; };
+		D11E053C2D7452510005FAAD /* ProfitabilityVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E053B2D7452510005FAAD /* ProfitabilityVC.swift */; };
+		D11E053E2D74525F0005FAAD /* QuotesVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E053D2D74525F0005FAAD /* QuotesVC.swift */; };
+		D11E05402D74526E0005FAAD /* PiggyBankVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E053F2D74526E0005FAAD /* PiggyBankVC.swift */; };
+		D11E05422D7452790005FAAD /* SettingsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05412D7452790005FAAD /* SettingsVC.swift */; };
+		D11E05452D7452C70005FAAD /* TabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05442D7452C70005FAAD /* TabBarController.swift */; };
+		D11E05472D7454870005FAAD /* MyColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05462D7454870005FAAD /* MyColors.swift */; };
+		D11E05492D7455360005FAAD /* FontManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05482D7455360005FAAD /* FontManager.swift */; };
+		D11E054B2D7463D70005FAAD /* ShareCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = D11E054A2D7463D70005FAAD /* ShareCell.xib */; };
+		D11E054E2D746EFE0005FAAD /* ShareCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E054D2D746EFE0005FAAD /* ShareCell.swift */; };
+		D11E05502D7472110005FAAD /* Share.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E054F2D7472110005FAAD /* Share.swift */; };
+		D11E05522D7474340005FAAD /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05512D7474340005FAAD /* CoreDataManager.swift */; };
+		D11E05552D7474730005FAAD /* Shares.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05542D7474730005FAAD /* Shares.swift */; };
+		D11E05572D7480AA0005FAAD /* CollectShareVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05562D7480AA0005FAAD /* CollectShareVC.swift */; };
+		D11E055A2D7572E70005FAAD /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = D11E05592D7572E70005FAAD /* SnapKit */; };
+		D11E055C2D758B080005FAAD /* QuoteCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E055B2D758B080005FAAD /* QuoteCell.swift */; };
+		D11E055E2D758DA00005FAAD /* Quotes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E055D2D758DA00005FAAD /* Quotes.swift */; };
+		D11E05602D75A7B70005FAAD /* History.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E055F2D75A7B70005FAAD /* History.swift */; };
+		D11E05622D75A7F90005FAAD /* HistoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05612D75A7F90005FAAD /* HistoryManager.swift */; };
+		D11E05642D75B15F0005FAAD /* RandomizeAlertVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11E05632D75B15F0005FAAD /* RandomizeAlertVC.swift */; };
+		D11E05672D75BA500005FAAD /* nunito-sans-latin-700-normal.otf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05652D75BA500005FAAD /* nunito-sans-latin-700-normal.otf */; };
+		D11E05682D75BA500005FAAD /* nunito-sans-latin-400-normal.otf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05662D75BA500005FAAD /* nunito-sans-latin-400-normal.otf */; };
+		D11E056C2D75BBA40005FAAD /* nunito-sans-latin-800-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05692D75BBA40005FAAD /* nunito-sans-latin-800-normal.ttf */; };
+		D11E056D2D75BBA40005FAAD /* nunito-sans-latin-700-italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E056A2D75BBA40005FAAD /* nunito-sans-latin-700-italic.ttf */; };
+		D11E056E2D75BBA40005FAAD /* nunito-sans-latin-500-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E056B2D75BBA40005FAAD /* nunito-sans-latin-500-normal.ttf */; };
+		D11E06152D75BC360005FAAD /* NunitoSans_7pt_Condensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E056F2D75BC2E0005FAAD /* NunitoSans_7pt_Condensed-BlackItalic.ttf */; };
+		D11E06162D75BC360005FAAD /* NunitoSans_7pt_Expanded-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05702D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Italic.ttf */; };
+		D11E06172D75BC360005FAAD /* NunitoSans_7pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05712D75BC2E0005FAAD /* NunitoSans_7pt-Black.ttf */; };
+		D11E06182D75BC360005FAAD /* NunitoSans_7pt_Expanded-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05722D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Regular.ttf */; };
+		D11E06192D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05732D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-ExtraLight.ttf */; };
+		D11E061A2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05742D75BC2E0005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBold.ttf */; };
+		D11E061B2D75BC360005FAAD /* NunitoSans_7pt_Expanded-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05752D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Medium.ttf */; };
+		D11E061C2D75BC360005FAAD /* NunitoSans_10pt_Expanded-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05762D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-LightItalic.ttf */; };
+		D11E061D2D75BC360005FAAD /* NunitoSans_10pt_Expanded-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05772D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-SemiBold.ttf */; };
+		D11E061E2D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05782D75BC2E0005FAAD /* NunitoSans_7pt_Condensed-ExtraLight.ttf */; };
+		D11E061F2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05792D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBoldItalic.ttf */; };
+		D11E06202D75BC360005FAAD /* NunitoSans_10pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E057A2D75BC2F0005FAAD /* NunitoSans_10pt-Bold.ttf */; };
+		D11E06212D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E057C2D75BC2F0005FAAD /* NunitoSans_7pt_SemiExpanded-Bold.ttf */; };
+		D11E06222D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E057D2D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBoldItalic.ttf */; };
+		D11E06232D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E057E2D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-ExtraLightItalic.ttf */; };
+		D11E06242D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E057F2D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-ExtraBoldItalic.ttf */; };
+		D11E06252D75BC360005FAAD /* nunito-sans-latin-700-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05802D75BC2F0005FAAD /* nunito-sans-latin-700-normal.ttf */; };
+		D11E06262D75BC360005FAAD /* NunitoSans_7pt_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05812D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-Bold.ttf */; };
+		D11E06272D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05822D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBold.ttf */; };
+		D11E06282D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05832D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-Medium.ttf */; };
+		D11E06292D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05842D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-LightItalic.ttf */; };
+		D11E062A2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05852D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-BlackItalic.ttf */; };
+		D11E062B2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05862D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-BoldItalic.ttf */; };
+		D11E062C2D75BC360005FAAD /* NunitoSans_10pt_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05872D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-SemiBoldItalic.ttf */; };
+		D11E062D2D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05882D75BC2F0005FAAD /* NunitoSans_7pt_Expanded-ExtraLightItalic.ttf */; };
+		D11E062E2D75BC360005FAAD /* NunitoSans_7pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05892D75BC2F0005FAAD /* NunitoSans_7pt-ExtraBold.ttf */; };
+		D11E062F2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E058A2D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-Regular.ttf */; };
+		D11E06302D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E058B2D75BC2F0005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLightItalic.ttf */; };
+		D11E06312D75BC360005FAAD /* nunito-sans-latin-400-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E058C2D75BC2F0005FAAD /* nunito-sans-latin-400-normal.ttf */; };
+		D11E06322D75BC360005FAAD /* NunitoSans_10pt_Expanded-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E058D2D75BC2F0005FAAD /* NunitoSans_10pt_Expanded-BlackItalic.ttf */; };
+		D11E06332D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E058E2D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBold.ttf */; };
+		D11E06342D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E058F2D75BC2F0005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLight.ttf */; };
+		D11E06352D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05902D75BC2F0005FAAD /* NunitoSans_7pt_Expanded-ExtraBold.ttf */; };
+		D11E06362D75BC360005FAAD /* NunitoSans_10pt_Expanded-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05912D75BC2F0005FAAD /* NunitoSans_10pt_Expanded-Italic.ttf */; };
+		D11E06372D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05922D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-ExtraLight.ttf */; };
+		D11E06382D75BC360005FAAD /* NunitoSans_7pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05932D75BC2F0005FAAD /* NunitoSans_7pt-MediumItalic.ttf */; };
+		D11E06392D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05942D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-MediumItalic.ttf */; };
+		D11E063A2D75BC360005FAAD /* NunitoSans_10pt_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05952D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-LightItalic.ttf */; };
+		D11E063B2D75BC360005FAAD /* NunitoSans_7pt_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05962D75BC300005FAAD /* NunitoSans_7pt_Condensed-Italic.ttf */; };
+		D11E063C2D75BC360005FAAD /* NunitoSans_10pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05972D75BC300005FAAD /* NunitoSans_10pt-SemiBoldItalic.ttf */; };
+		D11E063D2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05982D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-Italic.ttf */; };
+		D11E063E2D75BC360005FAAD /* NunitoSans_7pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05992D75BC300005FAAD /* NunitoSans_7pt-Italic.ttf */; };
+		D11E063F2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E059A2D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBoldItalic.ttf */; };
+		D11E06402D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E059B2D75BC300005FAAD /* NunitoSans_10pt_SemiCondensed-Light.ttf */; };
+		D11E06412D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E059C2D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBold.ttf */; };
+		D11E06422D75BC360005FAAD /* NunitoSans_10pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E059D2D75BC300005FAAD /* NunitoSans_10pt-Light.ttf */; };
+		D11E06432D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E059E2D75BC300005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBoldItalic.ttf */; };
+		D11E06442D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E059F2D75BC300005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLightItalic.ttf */; };
+		D11E06452D75BC360005FAAD /* NunitoSans_7pt_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A02D75BC300005FAAD /* NunitoSans_7pt_Condensed-SemiBoldItalic.ttf */; };
+		D11E06462D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A12D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-Black.ttf */; };
+		D11E06472D75BC360005FAAD /* NunitoSans_10pt_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A22D75BC300005FAAD /* NunitoSans_10pt_Condensed-Italic.ttf */; };
+		D11E06482D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A32D75BC300005FAAD /* NunitoSans_7pt_SemiCondensed-Regular.ttf */; };
+		D11E06492D75BC360005FAAD /* NunitoSans_10pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A42D75BC300005FAAD /* NunitoSans_10pt-ExtraLight.ttf */; };
+		D11E064A2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A52D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-Italic.ttf */; };
+		D11E064B2D75BC360005FAAD /* NunitoSans_10pt_Expanded-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A62D75BC310005FAAD /* NunitoSans_10pt_Expanded-Medium.ttf */; };
+		D11E064C2D75BC360005FAAD /* NunitoSans_10pt_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A72D75BC310005FAAD /* NunitoSans_10pt_Condensed-Regular.ttf */; };
+		D11E064D2D75BC360005FAAD /* NunitoSans_10pt_Condensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A82D75BC310005FAAD /* NunitoSans_10pt_Condensed-BlackItalic.ttf */; };
+		D11E064E2D75BC360005FAAD /* NunitoSans_7pt_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05A92D75BC310005FAAD /* NunitoSans_7pt_Condensed-Regular.ttf */; };
+		D11E064F2D75BC360005FAAD /* NunitoSans_10pt_Condensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05AA2D75BC310005FAAD /* NunitoSans_10pt_Condensed-Black.ttf */; };
+		D11E06502D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05AB2D75BC310005FAAD /* NunitoSans_10pt_Condensed-ExtraBold.ttf */; };
+		D11E06512D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05AC2D75BC310005FAAD /* NunitoSans_7pt_SemiCondensed-Italic.ttf */; };
+		D11E06522D75BC360005FAAD /* NunitoSans_7pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05AD2D75BC310005FAAD /* NunitoSans_7pt-SemiBoldItalic.ttf */; };
+		D11E06532D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05AE2D75BC310005FAAD /* NunitoSans_10pt_Expanded-ExtraBoldItalic.ttf */; };
+		D11E06542D75BC360005FAAD /* NunitoSans_7pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05AF2D75BC310005FAAD /* NunitoSans_7pt-BoldItalic.ttf */; };
+		D11E06552D75BC360005FAAD /* NunitoSans_10pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B02D75BC310005FAAD /* NunitoSans_10pt-BoldItalic.ttf */; };
+		D11E06562D75BC360005FAAD /* NunitoSans_10pt_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B12D75BC310005FAAD /* NunitoSans_10pt_Condensed-Bold.ttf */; };
+		D11E06572D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B22D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBold.ttf */; };
+		D11E06582D75BC360005FAAD /* NunitoSans_10pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B32D75BC310005FAAD /* NunitoSans_10pt-Medium.ttf */; };
+		D11E06592D75BC360005FAAD /* NunitoSans_7pt_Condensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B42D75BC310005FAAD /* NunitoSans_7pt_Condensed-Black.ttf */; };
+		D11E065A2D75BC360005FAAD /* NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B52D75BC310005FAAD /* NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf */; };
+		D11E065B2D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B62D75BC310005FAAD /* NunitoSans_10pt_Condensed-ExtraBoldItalic.ttf */; };
+		D11E065C2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B72D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-LightItalic.ttf */; };
+		D11E065D2D75BC360005FAAD /* NunitoSans_7pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B82D75BC320005FAAD /* NunitoSans_7pt-Bold.ttf */; };
+		D11E065E2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05B92D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-Black.ttf */; };
+		D11E065F2D75BC360005FAAD /* NunitoSans_10pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05BA2D75BC320005FAAD /* NunitoSans_10pt-Italic.ttf */; };
+		D11E06602D75BC360005FAAD /* NunitoSans_10pt_Expanded-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05BB2D75BC320005FAAD /* NunitoSans_10pt_Expanded-Light.ttf */; };
+		D11E06612D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05BC2D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLight.ttf */; };
+		D11E06622D75BC360005FAAD /* NunitoSans_7pt_Expanded-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05BD2D75BC320005FAAD /* NunitoSans_7pt_Expanded-BlackItalic.ttf */; };
+		D11E06632D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05BE2D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-BlackItalic.ttf */; };
+		D11E06642D75BC360005FAAD /* NunitoSans_10pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05BF2D75BC320005FAAD /* NunitoSans_10pt-MediumItalic.ttf */; };
+		D11E06652D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C02D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-Medium.ttf */; };
+		D11E06662D75BC360005FAAD /* NunitoSans_7pt_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C12D75BC320005FAAD /* NunitoSans_7pt_Condensed-MediumItalic.ttf */; };
+		D11E06672D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C22D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBoldItalic.ttf */; };
+		D11E06682D75BC360005FAAD /* NunitoSans_7pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C32D75BC320005FAAD /* NunitoSans_7pt-Regular.ttf */; };
+		D11E06692D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C42D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLightItalic.ttf */; };
+		D11E066A2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C52D75BC320005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLightItalic.ttf */; };
+		D11E066B2D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C62D75BC320005FAAD /* NunitoSans_7pt_Condensed-ExtraBold.ttf */; };
+		D11E066C2D75BC360005FAAD /* NunitoSans_10pt_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C72D75BC320005FAAD /* NunitoSans_10pt_Condensed-Medium.ttf */; };
+		D11E066D2D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C82D75BC320005FAAD /* NunitoSans_7pt_Expanded-ExtraLight.ttf */; };
+		D11E066E2D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05C92D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-Medium.ttf */; };
+		D11E066F2D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05CA2D75BC320005FAAD /* NunitoSans_10pt_Expanded-ExtraLightItalic.ttf */; };
+		D11E06702D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05CB2D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-MediumItalic.ttf */; };
+		D11E06712D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05CC2D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBold.ttf */; };
+		D11E06722D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05CD2D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-Light.ttf */; };
+		D11E06732D75BC360005FAAD /* NunitoSans_10pt_Expanded-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05CE2D75BC320005FAAD /* NunitoSans_10pt_Expanded-MediumItalic.ttf */; };
+		D11E06742D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05CF2D75BC320005FAAD /* NunitoSans_10pt_SemiExpanded-Light.ttf */; };
+		D11E06752D75BC360005FAAD /* NunitoSans_7pt_Expanded-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D02D75BC320005FAAD /* NunitoSans_7pt_Expanded-Black.ttf */; };
+		D11E06762D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D12D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-Italic.ttf */; };
+		D11E06772D75BC360005FAAD /* NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D22D75BC330005FAAD /* NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf */; };
+		D11E06782D75BC360005FAAD /* NunitoSans_10pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D32D75BC330005FAAD /* NunitoSans_10pt-ExtraBoldItalic.ttf */; };
+		D11E06792D75BC360005FAAD /* NunitoSans_7pt_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D42D75BC330005FAAD /* NunitoSans_7pt_Condensed-Medium.ttf */; };
+		D11E067A2D75BC360005FAAD /* NunitoSans_10pt_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D52D75BC330005FAAD /* NunitoSans_10pt_Condensed-MediumItalic.ttf */; };
+		D11E067B2D75BC360005FAAD /* NunitoSans_10pt_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D62D75BC330005FAAD /* NunitoSans_10pt_Condensed-SemiBold.ttf */; };
+		D11E067C2D75BC360005FAAD /* NunitoSans_10pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D72D75BC330005FAAD /* NunitoSans_10pt-ExtraLightItalic.ttf */; };
+		D11E067D2D75BC360005FAAD /* NunitoSans_7pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D82D75BC330005FAAD /* NunitoSans_7pt-Medium.ttf */; };
+		D11E067E2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05D92D75BC330005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLight.ttf */; };
+		D11E067F2D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05DA2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-LightItalic.ttf */; };
+		D11E06802D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05DB2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-Light.ttf */; };
+		D11E06812D75BC360005FAAD /* NunitoSans_10pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05DC2D75BC330005FAAD /* NunitoSans_10pt-LightItalic.ttf */; };
+		D11E06822D75BC360005FAAD /* NunitoSans_10pt_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05DD2D75BC330005FAAD /* NunitoSans_10pt_Condensed-Light.ttf */; };
+		D11E06832D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05DE2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-Bold.ttf */; };
+		D11E06842D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05DF2D75BC330005FAAD /* NunitoSans_7pt_Expanded-ExtraBoldItalic.ttf */; };
+		D11E06852D75BC360005FAAD /* NunitoSans_7pt_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E02D75BC330005FAAD /* NunitoSans_7pt_Condensed-SemiBold.ttf */; };
+		D11E06862D75BC360005FAAD /* NunitoSans_10pt_Expanded-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E12D75BC330005FAAD /* NunitoSans_10pt_Expanded-BoldItalic.ttf */; };
+		D11E06872D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E22D75BC330005FAAD /* NunitoSans_10pt_Expanded-ExtraBold.ttf */; };
+		D11E06882D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E32D75BC330005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBold.ttf */; };
+		D11E068A2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E52D75BC330005FAAD /* NunitoSans_7pt_SemiExpanded-Regular.ttf */; };
+		D11E068B2D75BC360005FAAD /* NunitoSans_7pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E62D75BC340005FAAD /* NunitoSans_7pt-ExtraBoldItalic.ttf */; };
+		D11E068C2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E72D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-Medium.ttf */; };
+		D11E068D2D75BC360005FAAD /* NunitoSans_10pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E82D75BC340005FAAD /* NunitoSans_10pt-SemiBold.ttf */; };
+		D11E068E2D75BC360005FAAD /* NunitoSans_7pt_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05E92D75BC340005FAAD /* NunitoSans_7pt_Condensed-BoldItalic.ttf */; };
+		D11E068F2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05EA2D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-MediumItalic.ttf */; };
+		D11E06902D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05EB2D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-Black.ttf */; };
+		D11E06912D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05EC2D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-BoldItalic.ttf */; };
+		D11E06922D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05ED2D75BC340005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBoldItalic.ttf */; };
+		D11E06932D75BC360005FAAD /* NunitoSans_7pt_Expanded-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05EE2D75BC340005FAAD /* NunitoSans_7pt_Expanded-BoldItalic.ttf */; };
+		D11E06942D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05EF2D75BC340005FAAD /* NunitoSans_10pt_Condensed-ExtraLightItalic.ttf */; };
+		D11E06952D75BC360005FAAD /* NunitoSans_10pt_Expanded-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F02D75BC340005FAAD /* NunitoSans_10pt_Expanded-Bold.ttf */; };
+		D11E06962D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F12D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBoldItalic.ttf */; };
+		D11E06972D75BC360005FAAD /* NunitoSans_7pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F22D75BC340005FAAD /* NunitoSans_7pt-SemiBold.ttf */; };
+		D11E06982D75BC360005FAAD /* NunitoSans_10pt_Expanded-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F32D75BC340005FAAD /* NunitoSans_10pt_Expanded-Black.ttf */; };
+		D11E06992D75BC360005FAAD /* NunitoSans_7pt_Expanded-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F42D75BC340005FAAD /* NunitoSans_7pt_Expanded-MediumItalic.ttf */; };
+		D11E069A2D75BC360005FAAD /* NunitoSans_10pt_Expanded-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F52D75BC340005FAAD /* NunitoSans_10pt_Expanded-SemiBoldItalic.ttf */; };
+		D11E069B2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F62D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-BoldItalic.ttf */; };
+		D11E069C2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F72D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-Bold.ttf */; };
+		D11E069D2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F82D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBoldItalic.ttf */; };
+		D11E069E2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05F92D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-Regular.ttf */; };
+		D11E069F2D75BC360005FAAD /* NunitoSans_7pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05FA2D75BC350005FAAD /* NunitoSans_7pt-ExtraLightItalic.ttf */; };
+		D11E06A02D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05FB2D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-LightItalic.ttf */; };
+		D11E06A12D75BC360005FAAD /* NunitoSans_7pt_Expanded-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05FC2D75BC350005FAAD /* NunitoSans_7pt_Expanded-Light.ttf */; };
+		D11E06A22D75BC360005FAAD /* NunitoSans_7pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05FD2D75BC350005FAAD /* NunitoSans_7pt-Light.ttf */; };
+		D11E06A32D75BC360005FAAD /* NunitoSans_7pt_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05FE2D75BC350005FAAD /* NunitoSans_7pt_Condensed-LightItalic.ttf */; };
+		D11E06A42D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E05FF2D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-BlackItalic.ttf */; };
+		D11E06A52D75BC360005FAAD /* NunitoSans_7pt_Expanded-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06002D75BC350005FAAD /* NunitoSans_7pt_Expanded-LightItalic.ttf */; };
+		D11E06A62D75BC360005FAAD /* NunitoSans_10pt_Expanded-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06012D75BC350005FAAD /* NunitoSans_10pt_Expanded-Regular.ttf */; };
+		D11E06A72D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06022D75BC350005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLight.ttf */; };
+		D11E06A82D75BC360005FAAD /* NunitoSans_7pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06032D75BC350005FAAD /* NunitoSans_7pt-BlackItalic.ttf */; };
+		D11E06A92D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06042D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-BoldItalic.ttf */; };
+		D11E06AA2D75BC360005FAAD /* NunitoSans_7pt_Expanded-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06052D75BC350005FAAD /* NunitoSans_7pt_Expanded-SemiBoldItalic.ttf */; };
+		D11E06AB2D75BC360005FAAD /* NunitoSans_7pt_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06062D75BC350005FAAD /* NunitoSans_7pt_Condensed-Light.ttf */; };
+		D11E06AC2D75BC360005FAAD /* NunitoSans_10pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06072D75BC350005FAAD /* NunitoSans_10pt-BlackItalic.ttf */; };
+		D11E06AD2D75BC360005FAAD /* NunitoSans_7pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06082D75BC350005FAAD /* NunitoSans_7pt-ExtraLight.ttf */; };
+		D11E06AE2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06092D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-Bold.ttf */; };
+		D11E06AF2D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E060A2D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-Black.ttf */; };
+		D11E06B02D75BC360005FAAD /* NunitoSans_7pt_Expanded-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E060B2D75BC350005FAAD /* NunitoSans_7pt_Expanded-Bold.ttf */; };
+		D11E06B12D75BC360005FAAD /* NunitoSans_7pt_Expanded-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E060C2D75BC350005FAAD /* NunitoSans_7pt_Expanded-SemiBold.ttf */; };
+		D11E06B22D75BC360005FAAD /* NunitoSans_7pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E060D2D75BC350005FAAD /* NunitoSans_7pt-LightItalic.ttf */; };
+		D11E06B32D75BC360005FAAD /* NunitoSans_10pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E060E2D75BC350005FAAD /* NunitoSans_10pt-Regular.ttf */; };
+		D11E06B42D75BC360005FAAD /* NunitoSans_10pt_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E060F2D75BC350005FAAD /* NunitoSans_10pt_Condensed-BoldItalic.ttf */; };
+		D11E06B52D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06102D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-BlackItalic.ttf */; };
+		D11E06B62D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06112D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-MediumItalic.ttf */; };
+		D11E06B72D75BC360005FAAD /* NunitoSans_10pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06122D75BC360005FAAD /* NunitoSans_10pt-Black.ttf */; };
+		D11E06B82D75BC360005FAAD /* NunitoSans_10pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06132D75BC360005FAAD /* NunitoSans_10pt-ExtraBold.ttf */; };
+		D11E06B92D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06142D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBold.ttf */; };
+		D11E06BC2D75C09A0005FAAD /* Inter_18pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D11E06BB2D75C09A0005FAAD /* Inter_18pt-Regular.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D11E03A82D71EF090005FAAD /* TestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D11E03AB2D71EF090005FAAD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D11E03AD2D71EF090005FAAD /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D11E03AF2D71EF090005FAAD /* InitialVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InitialVC.swift; sourceTree = "<group>"; };
+		D11E03B22D71EF090005FAAD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D11E03B52D71EF090005FAAD /* TestApp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = TestApp.xcdatamodel; sourceTree = "<group>"; };
+		D11E03B72D71EF0B0005FAAD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D11E03BA2D71EF0B0005FAAD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D11E03BC2D71EF0B0005FAAD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D11E05232D7395470005FAAD /* SettingAccountVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingAccountVC.swift; sourceTree = "<group>"; };
+		D11E05372D744CC10005FAAD /* UserDataConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDataConfiguration.swift; sourceTree = "<group>"; };
+		D11E05392D7452370005FAAD /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
+		D11E053B2D7452510005FAAD /* ProfitabilityVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfitabilityVC.swift; sourceTree = "<group>"; };
+		D11E053D2D74525F0005FAAD /* QuotesVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuotesVC.swift; sourceTree = "<group>"; };
+		D11E053F2D74526E0005FAAD /* PiggyBankVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiggyBankVC.swift; sourceTree = "<group>"; };
+		D11E05412D7452790005FAAD /* SettingsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsVC.swift; sourceTree = "<group>"; };
+		D11E05442D7452C70005FAAD /* TabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarController.swift; sourceTree = "<group>"; };
+		D11E05462D7454870005FAAD /* MyColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyColors.swift; sourceTree = "<group>"; };
+		D11E05482D7455360005FAAD /* FontManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontManager.swift; sourceTree = "<group>"; };
+		D11E054A2D7463D70005FAAD /* ShareCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ShareCell.xib; sourceTree = "<group>"; };
+		D11E054D2D746EFE0005FAAD /* ShareCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCell.swift; sourceTree = "<group>"; };
+		D11E054F2D7472110005FAAD /* Share.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Share.swift; sourceTree = "<group>"; };
+		D11E05512D7474340005FAAD /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		D11E05542D7474730005FAAD /* Shares.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shares.swift; sourceTree = "<group>"; };
+		D11E05562D7480AA0005FAAD /* CollectShareVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectShareVC.swift; sourceTree = "<group>"; };
+		D11E055B2D758B080005FAAD /* QuoteCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteCell.swift; sourceTree = "<group>"; };
+		D11E055D2D758DA00005FAAD /* Quotes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quotes.swift; sourceTree = "<group>"; };
+		D11E055F2D75A7B70005FAAD /* History.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = History.swift; sourceTree = "<group>"; };
+		D11E05612D75A7F90005FAAD /* HistoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryManager.swift; sourceTree = "<group>"; };
+		D11E05632D75B15F0005FAAD /* RandomizeAlertVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomizeAlertVC.swift; sourceTree = "<group>"; };
+		D11E05652D75BA500005FAAD /* nunito-sans-latin-700-normal.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "nunito-sans-latin-700-normal.otf"; sourceTree = "<group>"; };
+		D11E05662D75BA500005FAAD /* nunito-sans-latin-400-normal.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "nunito-sans-latin-400-normal.otf"; sourceTree = "<group>"; };
+		D11E05692D75BBA40005FAAD /* nunito-sans-latin-800-normal.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "nunito-sans-latin-800-normal.ttf"; sourceTree = "<group>"; };
+		D11E056A2D75BBA40005FAAD /* nunito-sans-latin-700-italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "nunito-sans-latin-700-italic.ttf"; sourceTree = "<group>"; };
+		D11E056B2D75BBA40005FAAD /* nunito-sans-latin-500-normal.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "nunito-sans-latin-500-normal.ttf"; sourceTree = "<group>"; };
+		D11E056F2D75BC2E0005FAAD /* NunitoSans_7pt_Condensed-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E05702D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05712D75BC2E0005FAAD /* NunitoSans_7pt-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-Black.ttf"; sourceTree = "<group>"; };
+		D11E05722D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-Regular.ttf"; sourceTree = "<group>"; };
+		D11E05732D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05742D75BC2E0005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E05752D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05762D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05772D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E05782D75BC2E0005FAAD /* NunitoSans_7pt_Condensed-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05792D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E057A2D75BC2F0005FAAD /* NunitoSans_10pt-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-Bold.ttf"; sourceTree = "<group>"; };
+		D11E057C2D75BC2F0005FAAD /* NunitoSans_7pt_SemiExpanded-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-Bold.ttf"; sourceTree = "<group>"; };
+		D11E057D2D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E057E2D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E057F2D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05802D75BC2F0005FAAD /* nunito-sans-latin-700-normal.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "nunito-sans-latin-700-normal.ttf"; sourceTree = "<group>"; };
+		D11E05812D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-Bold.ttf"; sourceTree = "<group>"; };
+		D11E05822D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E05832D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05842D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05852D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E05862D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05872D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05882D75BC2F0005FAAD /* NunitoSans_7pt_Expanded-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05892D75BC2F0005FAAD /* NunitoSans_7pt-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E058A2D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-Regular.ttf"; sourceTree = "<group>"; };
+		D11E058B2D75BC2F0005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E058C2D75BC2F0005FAAD /* nunito-sans-latin-400-normal.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "nunito-sans-latin-400-normal.ttf"; sourceTree = "<group>"; };
+		D11E058D2D75BC2F0005FAAD /* NunitoSans_10pt_Expanded-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E058E2D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E058F2D75BC2F0005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05902D75BC2F0005FAAD /* NunitoSans_7pt_Expanded-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E05912D75BC2F0005FAAD /* NunitoSans_10pt_Expanded-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05922D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05932D75BC2F0005FAAD /* NunitoSans_7pt-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05942D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05952D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05962D75BC300005FAAD /* NunitoSans_7pt_Condensed-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05972D75BC300005FAAD /* NunitoSans_10pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05982D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05992D75BC300005FAAD /* NunitoSans_7pt-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-Italic.ttf"; sourceTree = "<group>"; };
+		D11E059A2D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E059B2D75BC300005FAAD /* NunitoSans_10pt_SemiCondensed-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-Light.ttf"; sourceTree = "<group>"; };
+		D11E059C2D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E059D2D75BC300005FAAD /* NunitoSans_10pt-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-Light.ttf"; sourceTree = "<group>"; };
+		D11E059E2D75BC300005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E059F2D75BC300005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05A02D75BC300005FAAD /* NunitoSans_7pt_Condensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05A12D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-Black.ttf"; sourceTree = "<group>"; };
+		D11E05A22D75BC300005FAAD /* NunitoSans_10pt_Condensed-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05A32D75BC300005FAAD /* NunitoSans_7pt_SemiCondensed-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-Regular.ttf"; sourceTree = "<group>"; };
+		D11E05A42D75BC300005FAAD /* NunitoSans_10pt-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05A52D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05A62D75BC310005FAAD /* NunitoSans_10pt_Expanded-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05A72D75BC310005FAAD /* NunitoSans_10pt_Condensed-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-Regular.ttf"; sourceTree = "<group>"; };
+		D11E05A82D75BC310005FAAD /* NunitoSans_10pt_Condensed-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E05A92D75BC310005FAAD /* NunitoSans_7pt_Condensed-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-Regular.ttf"; sourceTree = "<group>"; };
+		D11E05AA2D75BC310005FAAD /* NunitoSans_10pt_Condensed-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-Black.ttf"; sourceTree = "<group>"; };
+		D11E05AB2D75BC310005FAAD /* NunitoSans_10pt_Condensed-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E05AC2D75BC310005FAAD /* NunitoSans_7pt_SemiCondensed-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05AD2D75BC310005FAAD /* NunitoSans_7pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05AE2D75BC310005FAAD /* NunitoSans_10pt_Expanded-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05AF2D75BC310005FAAD /* NunitoSans_7pt-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05B02D75BC310005FAAD /* NunitoSans_10pt-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05B12D75BC310005FAAD /* NunitoSans_10pt_Condensed-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-Bold.ttf"; sourceTree = "<group>"; };
+		D11E05B22D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E05B32D75BC310005FAAD /* NunitoSans_10pt-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05B42D75BC310005FAAD /* NunitoSans_7pt_Condensed-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-Black.ttf"; sourceTree = "<group>"; };
+		D11E05B52D75BC310005FAAD /* NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf"; sourceTree = "<group>"; };
+		D11E05B62D75BC310005FAAD /* NunitoSans_10pt_Condensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05B72D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05B82D75BC320005FAAD /* NunitoSans_7pt-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-Bold.ttf"; sourceTree = "<group>"; };
+		D11E05B92D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-Black.ttf"; sourceTree = "<group>"; };
+		D11E05BA2D75BC320005FAAD /* NunitoSans_10pt-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05BB2D75BC320005FAAD /* NunitoSans_10pt_Expanded-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-Light.ttf"; sourceTree = "<group>"; };
+		D11E05BC2D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05BD2D75BC320005FAAD /* NunitoSans_7pt_Expanded-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E05BE2D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E05BF2D75BC320005FAAD /* NunitoSans_10pt-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05C02D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05C12D75BC320005FAAD /* NunitoSans_7pt_Condensed-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05C22D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05C32D75BC320005FAAD /* NunitoSans_7pt-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-Regular.ttf"; sourceTree = "<group>"; };
+		D11E05C42D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05C52D75BC320005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05C62D75BC320005FAAD /* NunitoSans_7pt_Condensed-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E05C72D75BC320005FAAD /* NunitoSans_10pt_Condensed-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05C82D75BC320005FAAD /* NunitoSans_7pt_Expanded-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05C92D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05CA2D75BC320005FAAD /* NunitoSans_10pt_Expanded-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05CB2D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05CC2D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E05CD2D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-Light.ttf"; sourceTree = "<group>"; };
+		D11E05CE2D75BC320005FAAD /* NunitoSans_10pt_Expanded-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05CF2D75BC320005FAAD /* NunitoSans_10pt_SemiExpanded-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-Light.ttf"; sourceTree = "<group>"; };
+		D11E05D02D75BC320005FAAD /* NunitoSans_7pt_Expanded-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-Black.ttf"; sourceTree = "<group>"; };
+		D11E05D12D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-Italic.ttf"; sourceTree = "<group>"; };
+		D11E05D22D75BC330005FAAD /* NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf"; sourceTree = "<group>"; };
+		D11E05D32D75BC330005FAAD /* NunitoSans_10pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05D42D75BC330005FAAD /* NunitoSans_7pt_Condensed-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05D52D75BC330005FAAD /* NunitoSans_10pt_Condensed-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05D62D75BC330005FAAD /* NunitoSans_10pt_Condensed-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E05D72D75BC330005FAAD /* NunitoSans_10pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05D82D75BC330005FAAD /* NunitoSans_7pt-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05D92D75BC330005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E05DA2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05DB2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-Light.ttf"; sourceTree = "<group>"; };
+		D11E05DC2D75BC330005FAAD /* NunitoSans_10pt-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05DD2D75BC330005FAAD /* NunitoSans_10pt_Condensed-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-Light.ttf"; sourceTree = "<group>"; };
+		D11E05DE2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-Bold.ttf"; sourceTree = "<group>"; };
+		D11E05DF2D75BC330005FAAD /* NunitoSans_7pt_Expanded-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05E02D75BC330005FAAD /* NunitoSans_7pt_Condensed-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E05E12D75BC330005FAAD /* NunitoSans_10pt_Expanded-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05E22D75BC330005FAAD /* NunitoSans_10pt_Expanded-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E05E32D75BC330005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E05E52D75BC330005FAAD /* NunitoSans_7pt_SemiExpanded-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-Regular.ttf"; sourceTree = "<group>"; };
+		D11E05E62D75BC340005FAAD /* NunitoSans_7pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05E72D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-Medium.ttf"; sourceTree = "<group>"; };
+		D11E05E82D75BC340005FAAD /* NunitoSans_10pt-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E05E92D75BC340005FAAD /* NunitoSans_7pt_Condensed-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05EA2D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05EB2D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-Black.ttf"; sourceTree = "<group>"; };
+		D11E05EC2D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05ED2D75BC340005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05EE2D75BC340005FAAD /* NunitoSans_7pt_Expanded-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05EF2D75BC340005FAAD /* NunitoSans_10pt_Condensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05F02D75BC340005FAAD /* NunitoSans_10pt_Expanded-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-Bold.ttf"; sourceTree = "<group>"; };
+		D11E05F12D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05F22D75BC340005FAAD /* NunitoSans_7pt-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E05F32D75BC340005FAAD /* NunitoSans_10pt_Expanded-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-Black.ttf"; sourceTree = "<group>"; };
+		D11E05F42D75BC340005FAAD /* NunitoSans_7pt_Expanded-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E05F52D75BC340005FAAD /* NunitoSans_10pt_Expanded-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05F62D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05F72D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-Bold.ttf"; sourceTree = "<group>"; };
+		D11E05F82D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E05F92D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-Regular.ttf"; sourceTree = "<group>"; };
+		D11E05FA2D75BC350005FAAD /* NunitoSans_7pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05FB2D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05FC2D75BC350005FAAD /* NunitoSans_7pt_Expanded-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-Light.ttf"; sourceTree = "<group>"; };
+		D11E05FD2D75BC350005FAAD /* NunitoSans_7pt-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-Light.ttf"; sourceTree = "<group>"; };
+		D11E05FE2D75BC350005FAAD /* NunitoSans_7pt_Condensed-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E05FF2D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E06002D75BC350005FAAD /* NunitoSans_7pt_Expanded-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E06012D75BC350005FAAD /* NunitoSans_10pt_Expanded-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Expanded-Regular.ttf"; sourceTree = "<group>"; };
+		D11E06022D75BC350005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiExpanded-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E06032D75BC350005FAAD /* NunitoSans_7pt-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E06042D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E06052D75BC350005FAAD /* NunitoSans_7pt_Expanded-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E06062D75BC350005FAAD /* NunitoSans_7pt_Condensed-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Condensed-Light.ttf"; sourceTree = "<group>"; };
+		D11E06072D75BC350005FAAD /* NunitoSans_10pt-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E06082D75BC350005FAAD /* NunitoSans_7pt-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D11E06092D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-Bold.ttf"; sourceTree = "<group>"; };
+		D11E060A2D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-Black.ttf"; sourceTree = "<group>"; };
+		D11E060B2D75BC350005FAAD /* NunitoSans_7pt_Expanded-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-Bold.ttf"; sourceTree = "<group>"; };
+		D11E060C2D75BC350005FAAD /* NunitoSans_7pt_Expanded-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_Expanded-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E060D2D75BC350005FAAD /* NunitoSans_7pt-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt-LightItalic.ttf"; sourceTree = "<group>"; };
+		D11E060E2D75BC350005FAAD /* NunitoSans_10pt-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-Regular.ttf"; sourceTree = "<group>"; };
+		D11E060F2D75BC350005FAAD /* NunitoSans_10pt_Condensed-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_Condensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		D11E06102D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiCondensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		D11E06112D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt_SemiExpanded-MediumItalic.ttf"; sourceTree = "<group>"; };
+		D11E06122D75BC360005FAAD /* NunitoSans_10pt-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-Black.ttf"; sourceTree = "<group>"; };
+		D11E06132D75BC360005FAAD /* NunitoSans_10pt-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_10pt-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D11E06142D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NunitoSans_7pt_SemiCondensed-SemiBold.ttf"; sourceTree = "<group>"; };
+		D11E06BB2D75C09A0005FAAD /* Inter_18pt-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter_18pt-Regular.ttf"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D11E03A52D71EF090005FAAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D11E055A2D7572E70005FAAD /* SnapKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D11E039F2D71EF090005FAAD = {
+			isa = PBXGroup;
+			children = (
+				D11E03AA2D71EF090005FAAD /* TestApp */,
+				D11E03A92D71EF090005FAAD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D11E03A92D71EF090005FAAD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D11E03A82D71EF090005FAAD /* TestApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D11E03AA2D71EF090005FAAD /* TestApp */ = {
+			isa = PBXGroup;
+			children = (
+				D11E03C22D71EF180005FAAD /* App */,
+				D11E03C42D71EF780005FAAD /* Controller */,
+				D11E03C32D71EF6C0005FAAD /* Storyboards */,
+				D11E03BC2D71EF0B0005FAAD /* Info.plist */,
+				D11E05532D7474650005FAAD /* Model */,
+				D11E054C2D746EE60005FAAD /* View */,
+				D11E05432D7452AC0005FAAD /* Containers */,
+				D11E06BA2D75BECE0005FAAD /* Fonts */,
+				D11E03C52D71EF800005FAAD /* CoreData */,
+			);
+			path = TestApp;
+			sourceTree = "<group>";
+		};
+		D11E03C22D71EF180005FAAD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D11E03AB2D71EF090005FAAD /* AppDelegate.swift */,
+				D11E03AD2D71EF090005FAAD /* SceneDelegate.swift */,
+				D11E03B72D71EF0B0005FAAD /* Assets.xcassets */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D11E03C32D71EF6C0005FAAD /* Storyboards */ = {
+			isa = PBXGroup;
+			children = (
+				D11E03B12D71EF090005FAAD /* Main.storyboard */,
+				D11E03B92D71EF0B0005FAAD /* LaunchScreen.storyboard */,
+				D11E054A2D7463D70005FAAD /* ShareCell.xib */,
+			);
+			path = Storyboards;
+			sourceTree = "<group>";
+		};
+		D11E03C42D71EF780005FAAD /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				D11E03AF2D71EF090005FAAD /* InitialVC.swift */,
+				D11E05232D7395470005FAAD /* SettingAccountVC.swift */,
+				D11E05392D7452370005FAAD /* HomeVC.swift */,
+				D11E053B2D7452510005FAAD /* ProfitabilityVC.swift */,
+				D11E053D2D74525F0005FAAD /* QuotesVC.swift */,
+				D11E053F2D74526E0005FAAD /* PiggyBankVC.swift */,
+				D11E05412D7452790005FAAD /* SettingsVC.swift */,
+				D11E05562D7480AA0005FAAD /* CollectShareVC.swift */,
+				D11E05632D75B15F0005FAAD /* RandomizeAlertVC.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		D11E03C52D71EF800005FAAD /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				D11E03B42D71EF090005FAAD /* TestApp.xcdatamodeld */,
+				D11E054F2D7472110005FAAD /* Share.swift */,
+				D11E05512D7474340005FAAD /* CoreDataManager.swift */,
+				D11E05372D744CC10005FAAD /* UserDataConfiguration.swift */,
+				D11E055F2D75A7B70005FAAD /* History.swift */,
+				D11E05612D75A7F90005FAAD /* HistoryManager.swift */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		D11E03C62D71F1CB0005FAAD /* MyFonts */ = {
+			isa = PBXGroup;
+			children = (
+				D11E058C2D75BC2F0005FAAD /* nunito-sans-latin-400-normal.ttf */,
+				D11E05802D75BC2F0005FAAD /* nunito-sans-latin-700-normal.ttf */,
+				D11E05B42D75BC310005FAAD /* NunitoSans_7pt_Condensed-Black.ttf */,
+				D11E056F2D75BC2E0005FAAD /* NunitoSans_7pt_Condensed-BlackItalic.ttf */,
+				D11E05812D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-Bold.ttf */,
+				D11E05E92D75BC340005FAAD /* NunitoSans_7pt_Condensed-BoldItalic.ttf */,
+				D11E05C62D75BC320005FAAD /* NunitoSans_7pt_Condensed-ExtraBold.ttf */,
+				D11E057F2D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-ExtraBoldItalic.ttf */,
+				D11E05782D75BC2E0005FAAD /* NunitoSans_7pt_Condensed-ExtraLight.ttf */,
+				D11E057E2D75BC2F0005FAAD /* NunitoSans_7pt_Condensed-ExtraLightItalic.ttf */,
+				D11E05962D75BC300005FAAD /* NunitoSans_7pt_Condensed-Italic.ttf */,
+				D11E06062D75BC350005FAAD /* NunitoSans_7pt_Condensed-Light.ttf */,
+				D11E05FE2D75BC350005FAAD /* NunitoSans_7pt_Condensed-LightItalic.ttf */,
+				D11E05D42D75BC330005FAAD /* NunitoSans_7pt_Condensed-Medium.ttf */,
+				D11E05C12D75BC320005FAAD /* NunitoSans_7pt_Condensed-MediumItalic.ttf */,
+				D11E05A92D75BC310005FAAD /* NunitoSans_7pt_Condensed-Regular.ttf */,
+				D11E05E02D75BC330005FAAD /* NunitoSans_7pt_Condensed-SemiBold.ttf */,
+				D11E05A02D75BC300005FAAD /* NunitoSans_7pt_Condensed-SemiBoldItalic.ttf */,
+				D11E05D02D75BC320005FAAD /* NunitoSans_7pt_Expanded-Black.ttf */,
+				D11E05BD2D75BC320005FAAD /* NunitoSans_7pt_Expanded-BlackItalic.ttf */,
+				D11E060B2D75BC350005FAAD /* NunitoSans_7pt_Expanded-Bold.ttf */,
+				D11E05EE2D75BC340005FAAD /* NunitoSans_7pt_Expanded-BoldItalic.ttf */,
+				D11E05902D75BC2F0005FAAD /* NunitoSans_7pt_Expanded-ExtraBold.ttf */,
+				D11E05DF2D75BC330005FAAD /* NunitoSans_7pt_Expanded-ExtraBoldItalic.ttf */,
+				D11E05C82D75BC320005FAAD /* NunitoSans_7pt_Expanded-ExtraLight.ttf */,
+				D11E05882D75BC2F0005FAAD /* NunitoSans_7pt_Expanded-ExtraLightItalic.ttf */,
+				D11E05702D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Italic.ttf */,
+				D11E05FC2D75BC350005FAAD /* NunitoSans_7pt_Expanded-Light.ttf */,
+				D11E06002D75BC350005FAAD /* NunitoSans_7pt_Expanded-LightItalic.ttf */,
+				D11E05752D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Medium.ttf */,
+				D11E05F42D75BC340005FAAD /* NunitoSans_7pt_Expanded-MediumItalic.ttf */,
+				D11E05722D75BC2E0005FAAD /* NunitoSans_7pt_Expanded-Regular.ttf */,
+				D11E060C2D75BC350005FAAD /* NunitoSans_7pt_Expanded-SemiBold.ttf */,
+				D11E06052D75BC350005FAAD /* NunitoSans_7pt_Expanded-SemiBoldItalic.ttf */,
+				D11E060A2D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-Black.ttf */,
+				D11E05FF2D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-BlackItalic.ttf */,
+				D11E05DE2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-Bold.ttf */,
+				D11E06042D75BC350005FAAD /* NunitoSans_7pt_SemiCondensed-BoldItalic.ttf */,
+				D11E05CC2D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBold.ttf */,
+				D11E05ED2D75BC340005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBoldItalic.ttf */,
+				D11E058F2D75BC2F0005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLight.ttf */,
+				D11E05C42D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLightItalic.ttf */,
+				D11E05AC2D75BC310005FAAD /* NunitoSans_7pt_SemiCondensed-Italic.ttf */,
+				D11E05DB2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-Light.ttf */,
+				D11E05DA2D75BC330005FAAD /* NunitoSans_7pt_SemiCondensed-LightItalic.ttf */,
+				D11E05C92D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-Medium.ttf */,
+				D11E05CB2D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-MediumItalic.ttf */,
+				D11E05A32D75BC300005FAAD /* NunitoSans_7pt_SemiCondensed-Regular.ttf */,
+				D11E06142D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBold.ttf */,
+				D11E05C22D75BC320005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBoldItalic.ttf */,
+				D11E05EB2D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-Black.ttf */,
+				D11E05BE2D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-BlackItalic.ttf */,
+				D11E057C2D75BC2F0005FAAD /* NunitoSans_7pt_SemiExpanded-Bold.ttf */,
+				D11E05F62D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-BoldItalic.ttf */,
+				D11E05742D75BC2E0005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBold.ttf */,
+				D11E05F12D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBoldItalic.ttf */,
+				D11E06022D75BC350005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLight.ttf */,
+				D11E058B2D75BC2F0005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLightItalic.ttf */,
+				D11E05A52D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-Italic.ttf */,
+				D11E05CD2D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-Light.ttf */,
+				D11E05B72D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-LightItalic.ttf */,
+				D11E05C02D75BC320005FAAD /* NunitoSans_7pt_SemiExpanded-Medium.ttf */,
+				D11E05EA2D75BC340005FAAD /* NunitoSans_7pt_SemiExpanded-MediumItalic.ttf */,
+				D11E05E52D75BC330005FAAD /* NunitoSans_7pt_SemiExpanded-Regular.ttf */,
+				D11E05B22D75BC310005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBold.ttf */,
+				D11E059E2D75BC300005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBoldItalic.ttf */,
+				D11E05712D75BC2E0005FAAD /* NunitoSans_7pt-Black.ttf */,
+				D11E06032D75BC350005FAAD /* NunitoSans_7pt-BlackItalic.ttf */,
+				D11E05B82D75BC320005FAAD /* NunitoSans_7pt-Bold.ttf */,
+				D11E05AF2D75BC310005FAAD /* NunitoSans_7pt-BoldItalic.ttf */,
+				D11E05892D75BC2F0005FAAD /* NunitoSans_7pt-ExtraBold.ttf */,
+				D11E05E62D75BC340005FAAD /* NunitoSans_7pt-ExtraBoldItalic.ttf */,
+				D11E06082D75BC350005FAAD /* NunitoSans_7pt-ExtraLight.ttf */,
+				D11E05FA2D75BC350005FAAD /* NunitoSans_7pt-ExtraLightItalic.ttf */,
+				D11E05992D75BC300005FAAD /* NunitoSans_7pt-Italic.ttf */,
+				D11E05FD2D75BC350005FAAD /* NunitoSans_7pt-Light.ttf */,
+				D11E060D2D75BC350005FAAD /* NunitoSans_7pt-LightItalic.ttf */,
+				D11E05D82D75BC330005FAAD /* NunitoSans_7pt-Medium.ttf */,
+				D11E05932D75BC2F0005FAAD /* NunitoSans_7pt-MediumItalic.ttf */,
+				D11E05C32D75BC320005FAAD /* NunitoSans_7pt-Regular.ttf */,
+				D11E05F22D75BC340005FAAD /* NunitoSans_7pt-SemiBold.ttf */,
+				D11E05AD2D75BC310005FAAD /* NunitoSans_7pt-SemiBoldItalic.ttf */,
+				D11E05AA2D75BC310005FAAD /* NunitoSans_10pt_Condensed-Black.ttf */,
+				D11E05A82D75BC310005FAAD /* NunitoSans_10pt_Condensed-BlackItalic.ttf */,
+				D11E05B12D75BC310005FAAD /* NunitoSans_10pt_Condensed-Bold.ttf */,
+				D11E060F2D75BC350005FAAD /* NunitoSans_10pt_Condensed-BoldItalic.ttf */,
+				D11E05AB2D75BC310005FAAD /* NunitoSans_10pt_Condensed-ExtraBold.ttf */,
+				D11E05B62D75BC310005FAAD /* NunitoSans_10pt_Condensed-ExtraBoldItalic.ttf */,
+				D11E05922D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-ExtraLight.ttf */,
+				D11E05EF2D75BC340005FAAD /* NunitoSans_10pt_Condensed-ExtraLightItalic.ttf */,
+				D11E05A22D75BC300005FAAD /* NunitoSans_10pt_Condensed-Italic.ttf */,
+				D11E05DD2D75BC330005FAAD /* NunitoSans_10pt_Condensed-Light.ttf */,
+				D11E05952D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-LightItalic.ttf */,
+				D11E05C72D75BC320005FAAD /* NunitoSans_10pt_Condensed-Medium.ttf */,
+				D11E05D52D75BC330005FAAD /* NunitoSans_10pt_Condensed-MediumItalic.ttf */,
+				D11E05A72D75BC310005FAAD /* NunitoSans_10pt_Condensed-Regular.ttf */,
+				D11E05D62D75BC330005FAAD /* NunitoSans_10pt_Condensed-SemiBold.ttf */,
+				D11E05872D75BC2F0005FAAD /* NunitoSans_10pt_Condensed-SemiBoldItalic.ttf */,
+				D11E05F32D75BC340005FAAD /* NunitoSans_10pt_Expanded-Black.ttf */,
+				D11E058D2D75BC2F0005FAAD /* NunitoSans_10pt_Expanded-BlackItalic.ttf */,
+				D11E05F02D75BC340005FAAD /* NunitoSans_10pt_Expanded-Bold.ttf */,
+				D11E05E12D75BC330005FAAD /* NunitoSans_10pt_Expanded-BoldItalic.ttf */,
+				D11E05E22D75BC330005FAAD /* NunitoSans_10pt_Expanded-ExtraBold.ttf */,
+				D11E05AE2D75BC310005FAAD /* NunitoSans_10pt_Expanded-ExtraBoldItalic.ttf */,
+				D11E05732D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-ExtraLight.ttf */,
+				D11E05CA2D75BC320005FAAD /* NunitoSans_10pt_Expanded-ExtraLightItalic.ttf */,
+				D11E05912D75BC2F0005FAAD /* NunitoSans_10pt_Expanded-Italic.ttf */,
+				D11E05BB2D75BC320005FAAD /* NunitoSans_10pt_Expanded-Light.ttf */,
+				D11E05762D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-LightItalic.ttf */,
+				D11E05A62D75BC310005FAAD /* NunitoSans_10pt_Expanded-Medium.ttf */,
+				D11E05CE2D75BC320005FAAD /* NunitoSans_10pt_Expanded-MediumItalic.ttf */,
+				D11E06012D75BC350005FAAD /* NunitoSans_10pt_Expanded-Regular.ttf */,
+				D11E05772D75BC2E0005FAAD /* NunitoSans_10pt_Expanded-SemiBold.ttf */,
+				D11E05F52D75BC340005FAAD /* NunitoSans_10pt_Expanded-SemiBoldItalic.ttf */,
+				D11E05B92D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-Black.ttf */,
+				D11E06102D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-BlackItalic.ttf */,
+				D11E05F72D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-Bold.ttf */,
+				D11E05EC2D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-BoldItalic.ttf */,
+				D11E05822D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBold.ttf */,
+				D11E05792D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBoldItalic.ttf */,
+				D11E05BC2D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLight.ttf */,
+				D11E059F2D75BC300005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLightItalic.ttf */,
+				D11E05D12D75BC320005FAAD /* NunitoSans_10pt_SemiCondensed-Italic.ttf */,
+				D11E059B2D75BC300005FAAD /* NunitoSans_10pt_SemiCondensed-Light.ttf */,
+				D11E05842D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-LightItalic.ttf */,
+				D11E05E72D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-Medium.ttf */,
+				D11E05942D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-MediumItalic.ttf */,
+				D11E058A2D75BC2F0005FAAD /* NunitoSans_10pt_SemiCondensed-Regular.ttf */,
+				D11E05E32D75BC330005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBold.ttf */,
+				D11E05F82D75BC340005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBoldItalic.ttf */,
+				D11E05A12D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-Black.ttf */,
+				D11E05852D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-BlackItalic.ttf */,
+				D11E06092D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-Bold.ttf */,
+				D11E05862D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-BoldItalic.ttf */,
+				D11E059C2D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBold.ttf */,
+				D11E057D2D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBoldItalic.ttf */,
+				D11E05D92D75BC330005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLight.ttf */,
+				D11E05C52D75BC320005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLightItalic.ttf */,
+				D11E05982D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-Italic.ttf */,
+				D11E05CF2D75BC320005FAAD /* NunitoSans_10pt_SemiExpanded-Light.ttf */,
+				D11E05FB2D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-LightItalic.ttf */,
+				D11E05832D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-Medium.ttf */,
+				D11E06112D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-MediumItalic.ttf */,
+				D11E05F92D75BC350005FAAD /* NunitoSans_10pt_SemiExpanded-Regular.ttf */,
+				D11E058E2D75BC2F0005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBold.ttf */,
+				D11E059A2D75BC300005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBoldItalic.ttf */,
+				D11E06122D75BC360005FAAD /* NunitoSans_10pt-Black.ttf */,
+				D11E06072D75BC350005FAAD /* NunitoSans_10pt-BlackItalic.ttf */,
+				D11E057A2D75BC2F0005FAAD /* NunitoSans_10pt-Bold.ttf */,
+				D11E05B02D75BC310005FAAD /* NunitoSans_10pt-BoldItalic.ttf */,
+				D11E06132D75BC360005FAAD /* NunitoSans_10pt-ExtraBold.ttf */,
+				D11E05D32D75BC330005FAAD /* NunitoSans_10pt-ExtraBoldItalic.ttf */,
+				D11E05A42D75BC300005FAAD /* NunitoSans_10pt-ExtraLight.ttf */,
+				D11E05D72D75BC330005FAAD /* NunitoSans_10pt-ExtraLightItalic.ttf */,
+				D11E05BA2D75BC320005FAAD /* NunitoSans_10pt-Italic.ttf */,
+				D11E059D2D75BC300005FAAD /* NunitoSans_10pt-Light.ttf */,
+				D11E05DC2D75BC330005FAAD /* NunitoSans_10pt-LightItalic.ttf */,
+				D11E05B32D75BC310005FAAD /* NunitoSans_10pt-Medium.ttf */,
+				D11E05BF2D75BC320005FAAD /* NunitoSans_10pt-MediumItalic.ttf */,
+				D11E060E2D75BC350005FAAD /* NunitoSans_10pt-Regular.ttf */,
+				D11E05E82D75BC340005FAAD /* NunitoSans_10pt-SemiBold.ttf */,
+				D11E05972D75BC300005FAAD /* NunitoSans_10pt-SemiBoldItalic.ttf */,
+				D11E05D22D75BC330005FAAD /* NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf */,
+				D11E05B52D75BC310005FAAD /* NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf */,
+				D11E05662D75BA500005FAAD /* nunito-sans-latin-400-normal.otf */,
+				D11E05652D75BA500005FAAD /* nunito-sans-latin-700-normal.otf */,
+				D11E056B2D75BBA40005FAAD /* nunito-sans-latin-500-normal.ttf */,
+				D11E056A2D75BBA40005FAAD /* nunito-sans-latin-700-italic.ttf */,
+				D11E05692D75BBA40005FAAD /* nunito-sans-latin-800-normal.ttf */,
+			);
+			path = MyFonts;
+			sourceTree = "<group>";
+		};
+		D11E05432D7452AC0005FAAD /* Containers */ = {
+			isa = PBXGroup;
+			children = (
+				D11E05442D7452C70005FAAD /* TabBarController.swift */,
+				D11E05462D7454870005FAAD /* MyColors.swift */,
+			);
+			path = Containers;
+			sourceTree = "<group>";
+		};
+		D11E054C2D746EE60005FAAD /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D11E054D2D746EFE0005FAAD /* ShareCell.swift */,
+				D11E055B2D758B080005FAAD /* QuoteCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		D11E05532D7474650005FAAD /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				D11E05542D7474730005FAAD /* Shares.swift */,
+				D11E055D2D758DA00005FAAD /* Quotes.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D11E06BA2D75BECE0005FAAD /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				D11E06BB2D75C09A0005FAAD /* Inter_18pt-Regular.ttf */,
+				D11E05482D7455360005FAAD /* FontManager.swift */,
+				D11E03C62D71F1CB0005FAAD /* MyFonts */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D11E03A72D71EF090005FAAD /* TestApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D11E03BF2D71EF0B0005FAAD /* Build configuration list for PBXNativeTarget "TestApp" */;
+			buildPhases = (
+				D11E03A42D71EF090005FAAD /* Sources */,
+				D11E03A52D71EF090005FAAD /* Frameworks */,
+				D11E03A62D71EF090005FAAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TestApp;
+			packageProductDependencies = (
+				D11E05592D7572E70005FAAD /* SnapKit */,
+			);
+			productName = TestApp;
+			productReference = D11E03A82D71EF090005FAAD /* TestApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D11E03A02D71EF090005FAAD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					D11E03A72D71EF090005FAAD = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = D11E03A32D71EF090005FAAD /* Build configuration list for PBXProject "TestApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D11E039F2D71EF090005FAAD;
+			packageReferences = (
+				D11E05582D7572E70005FAAD /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
+			productRefGroup = D11E03A92D71EF090005FAAD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D11E03A72D71EF090005FAAD /* TestApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D11E03A62D71EF090005FAAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D11E06712D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBold.ttf in Resources */,
+				D11E06772D75BC360005FAAD /* NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf in Resources */,
+				D11E06872D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraBold.ttf in Resources */,
+				D11E06B92D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBold.ttf in Resources */,
+				D11E06A62D75BC360005FAAD /* NunitoSans_10pt_Expanded-Regular.ttf in Resources */,
+				D11E06952D75BC360005FAAD /* NunitoSans_10pt_Expanded-Bold.ttf in Resources */,
+				D11E06412D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBold.ttf in Resources */,
+				D11E064F2D75BC360005FAAD /* NunitoSans_10pt_Condensed-Black.ttf in Resources */,
+				D11E06592D75BC360005FAAD /* NunitoSans_7pt_Condensed-Black.ttf in Resources */,
+				D11E06612D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLight.ttf in Resources */,
+				D11E063B2D75BC360005FAAD /* NunitoSans_7pt_Condensed-Italic.ttf in Resources */,
+				D11E06392D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-MediumItalic.ttf in Resources */,
+				D11E064B2D75BC360005FAAD /* NunitoSans_10pt_Expanded-Medium.ttf in Resources */,
+				D11E06932D75BC360005FAAD /* NunitoSans_7pt_Expanded-BoldItalic.ttf in Resources */,
+				D11E06792D75BC360005FAAD /* NunitoSans_7pt_Condensed-Medium.ttf in Resources */,
+				D11E061B2D75BC360005FAAD /* NunitoSans_7pt_Expanded-Medium.ttf in Resources */,
+				D11E056C2D75BBA40005FAAD /* nunito-sans-latin-800-normal.ttf in Resources */,
+				D11E06642D75BC360005FAAD /* NunitoSans_10pt-MediumItalic.ttf in Resources */,
+				D11E065C2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-LightItalic.ttf in Resources */,
+				D11E06902D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Black.ttf in Resources */,
+				D11E06342D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLight.ttf in Resources */,
+				D11E062F2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Regular.ttf in Resources */,
+				D11E06992D75BC360005FAAD /* NunitoSans_7pt_Expanded-MediumItalic.ttf in Resources */,
+				D11E06292D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-LightItalic.ttf in Resources */,
+				D11E06352D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraBold.ttf in Resources */,
+				D11E065D2D75BC360005FAAD /* NunitoSans_7pt-Bold.ttf in Resources */,
+				D11E061A2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBold.ttf in Resources */,
+				D11E06822D75BC360005FAAD /* NunitoSans_10pt_Condensed-Light.ttf in Resources */,
+				D11E067A2D75BC360005FAAD /* NunitoSans_10pt_Condensed-MediumItalic.ttf in Resources */,
+				D11E065E2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Black.ttf in Resources */,
+				D11E066B2D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraBold.ttf in Resources */,
+				D11E03BB2D71EF0B0005FAAD /* LaunchScreen.storyboard in Resources */,
+				D11E06882D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBold.ttf in Resources */,
+				D11E06922D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				D11E06252D75BC360005FAAD /* nunito-sans-latin-700-normal.ttf in Resources */,
+				D11E06602D75BC360005FAAD /* NunitoSans_10pt_Expanded-Light.ttf in Resources */,
+				D11E06522D75BC360005FAAD /* NunitoSans_7pt-SemiBoldItalic.ttf in Resources */,
+				D11E066D2D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraLight.ttf in Resources */,
+				D11E069E2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Regular.ttf in Resources */,
+				D11E06972D75BC360005FAAD /* NunitoSans_7pt-SemiBold.ttf in Resources */,
+				D11E06582D75BC360005FAAD /* NunitoSans_10pt-Medium.ttf in Resources */,
+				D11E06762D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Italic.ttf in Resources */,
+				D11E06172D75BC360005FAAD /* NunitoSans_7pt-Black.ttf in Resources */,
+				D11E06442D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraLightItalic.ttf in Resources */,
+				D11E064A2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Italic.ttf in Resources */,
+				D11E06302D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLightItalic.ttf in Resources */,
+				D11E06512D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Italic.ttf in Resources */,
+				D11E061E2D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraLight.ttf in Resources */,
+				D11E06322D75BC360005FAAD /* NunitoSans_10pt_Expanded-BlackItalic.ttf in Resources */,
+				D11E06692D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-ExtraLightItalic.ttf in Resources */,
+				D11E06A22D75BC360005FAAD /* NunitoSans_7pt-Light.ttf in Resources */,
+				D11E06722D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Light.ttf in Resources */,
+				D11E06A42D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-BlackItalic.ttf in Resources */,
+				D11E062A2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-BlackItalic.ttf in Resources */,
+				D11E068A2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Regular.ttf in Resources */,
+				D11E06B42D75BC360005FAAD /* NunitoSans_10pt_Condensed-BoldItalic.ttf in Resources */,
+				D11E06812D75BC360005FAAD /* NunitoSans_10pt-LightItalic.ttf in Resources */,
+				D11E06362D75BC360005FAAD /* NunitoSans_10pt_Expanded-Italic.ttf in Resources */,
+				D11E069C2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Bold.ttf in Resources */,
+				D11E06BC2D75C09A0005FAAD /* Inter_18pt-Regular.ttf in Resources */,
+				D11E06452D75BC360005FAAD /* NunitoSans_7pt_Condensed-SemiBoldItalic.ttf in Resources */,
+				D11E06232D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraLightItalic.ttf in Resources */,
+				D11E063D2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Italic.ttf in Resources */,
+				D11E06B12D75BC360005FAAD /* NunitoSans_7pt_Expanded-SemiBold.ttf in Resources */,
+				D11E066F2D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraLightItalic.ttf in Resources */,
+				D11E068F2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-MediumItalic.ttf in Resources */,
+				D11E064E2D75BC360005FAAD /* NunitoSans_7pt_Condensed-Regular.ttf in Resources */,
+				D11E06162D75BC360005FAAD /* NunitoSans_7pt_Expanded-Italic.ttf in Resources */,
+				D11E064D2D75BC360005FAAD /* NunitoSans_10pt_Condensed-BlackItalic.ttf in Resources */,
+				D11E06702D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-MediumItalic.ttf in Resources */,
+				D11E06832D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Bold.ttf in Resources */,
+				D11E06B32D75BC360005FAAD /* NunitoSans_10pt-Regular.ttf in Resources */,
+				D11E06AC2D75BC360005FAAD /* NunitoSans_10pt-BlackItalic.ttf in Resources */,
+				D11E06502D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraBold.ttf in Resources */,
+				D11E06912D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-BoldItalic.ttf in Resources */,
+				D11E06AB2D75BC360005FAAD /* NunitoSans_7pt_Condensed-Light.ttf in Resources */,
+				D11E06B82D75BC360005FAAD /* NunitoSans_10pt-ExtraBold.ttf in Resources */,
+				D11E069F2D75BC360005FAAD /* NunitoSans_7pt-ExtraLightItalic.ttf in Resources */,
+				D11E06262D75BC360005FAAD /* NunitoSans_7pt_Condensed-Bold.ttf in Resources */,
+				D11E067F2D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-LightItalic.ttf in Resources */,
+				D11E061C2D75BC360005FAAD /* NunitoSans_10pt_Expanded-LightItalic.ttf in Resources */,
+				D11E06152D75BC360005FAAD /* NunitoSans_7pt_Condensed-BlackItalic.ttf in Resources */,
+				D11E06632D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-BlackItalic.ttf in Resources */,
+				D11E065A2D75BC360005FAAD /* NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf in Resources */,
+				D11E054B2D7463D70005FAAD /* ShareCell.xib in Resources */,
+				D11E062D2D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraLightItalic.ttf in Resources */,
+				D11E06682D75BC360005FAAD /* NunitoSans_7pt-Regular.ttf in Resources */,
+				D11E06A52D75BC360005FAAD /* NunitoSans_7pt_Expanded-LightItalic.ttf in Resources */,
+				D11E061D2D75BC360005FAAD /* NunitoSans_10pt_Expanded-SemiBold.ttf in Resources */,
+				D11E06AE2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Bold.ttf in Resources */,
+				D11E06752D75BC360005FAAD /* NunitoSans_7pt_Expanded-Black.ttf in Resources */,
+				D11E06542D75BC360005FAAD /* NunitoSans_7pt-BoldItalic.ttf in Resources */,
+				D11E06652D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Medium.ttf in Resources */,
+				D11E066E2D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Medium.ttf in Resources */,
+				D11E06AF2D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Black.ttf in Resources */,
+				D11E068D2D75BC360005FAAD /* NunitoSans_10pt-SemiBold.ttf in Resources */,
+				D11E066A2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLightItalic.ttf in Resources */,
+				D11E062E2D75BC360005FAAD /* NunitoSans_7pt-ExtraBold.ttf in Resources */,
+				D11E067D2D75BC360005FAAD /* NunitoSans_7pt-Medium.ttf in Resources */,
+				D11E06A92D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-BoldItalic.ttf in Resources */,
+				D11E06742D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Light.ttf in Resources */,
+				D11E06562D75BC360005FAAD /* NunitoSans_10pt_Condensed-Bold.ttf in Resources */,
+				D11E06842D75BC360005FAAD /* NunitoSans_7pt_Expanded-ExtraBoldItalic.ttf in Resources */,
+				D11E061F2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				D11E066C2D75BC360005FAAD /* NunitoSans_10pt_Condensed-Medium.ttf in Resources */,
+				D11E06472D75BC360005FAAD /* NunitoSans_10pt_Condensed-Italic.ttf in Resources */,
+				D11E06372D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraLight.ttf in Resources */,
+				D11E064C2D75BC360005FAAD /* NunitoSans_10pt_Condensed-Regular.ttf in Resources */,
+				D11E063F2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBoldItalic.ttf in Resources */,
+				D11E06212D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-Bold.ttf in Resources */,
+				D11E06482D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Regular.ttf in Resources */,
+				D11E06242D75BC360005FAAD /* NunitoSans_7pt_Condensed-ExtraBoldItalic.ttf in Resources */,
+				D11E06532D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraBoldItalic.ttf in Resources */,
+				D11E06B02D75BC360005FAAD /* NunitoSans_7pt_Expanded-Bold.ttf in Resources */,
+				D11E06192D75BC360005FAAD /* NunitoSans_10pt_Expanded-ExtraLight.ttf in Resources */,
+				D11E06222D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraBoldItalic.ttf in Resources */,
+				D11E06A32D75BC360005FAAD /* NunitoSans_7pt_Condensed-LightItalic.ttf in Resources */,
+				D11E06782D75BC360005FAAD /* NunitoSans_10pt-ExtraBoldItalic.ttf in Resources */,
+				D11E06622D75BC360005FAAD /* NunitoSans_7pt_Expanded-BlackItalic.ttf in Resources */,
+				D11E06B62D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-MediumItalic.ttf in Resources */,
+				D11E06A12D75BC360005FAAD /* NunitoSans_7pt_Expanded-Light.ttf in Resources */,
+				D11E06982D75BC360005FAAD /* NunitoSans_10pt_Expanded-Black.ttf in Resources */,
+				D11E069A2D75BC360005FAAD /* NunitoSans_10pt_Expanded-SemiBoldItalic.ttf in Resources */,
+				D11E03B82D71EF0B0005FAAD /* Assets.xcassets in Resources */,
+				D11E06AD2D75BC360005FAAD /* NunitoSans_7pt-ExtraLight.ttf in Resources */,
+				D11E056E2D75BBA40005FAAD /* nunito-sans-latin-500-normal.ttf in Resources */,
+				D11E06462D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Black.ttf in Resources */,
+				D11E06A72D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraLight.ttf in Resources */,
+				D11E065B2D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraBoldItalic.ttf in Resources */,
+				D11E062B2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-BoldItalic.ttf in Resources */,
+				D11E06B52D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-BlackItalic.ttf in Resources */,
+				D11E067B2D75BC360005FAAD /* NunitoSans_10pt_Condensed-SemiBold.ttf in Resources */,
+				D11E06382D75BC360005FAAD /* NunitoSans_7pt-MediumItalic.ttf in Resources */,
+				D11E063E2D75BC360005FAAD /* NunitoSans_7pt-Italic.ttf in Resources */,
+				D11E06332D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-SemiBold.ttf in Resources */,
+				D11E06312D75BC360005FAAD /* nunito-sans-latin-400-normal.ttf in Resources */,
+				D11E06802D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-Light.ttf in Resources */,
+				D11E06492D75BC360005FAAD /* NunitoSans_10pt-ExtraLight.ttf in Resources */,
+				D11E06402D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Light.ttf in Resources */,
+				D11E06862D75BC360005FAAD /* NunitoSans_10pt_Expanded-BoldItalic.ttf in Resources */,
+				D11E06A82D75BC360005FAAD /* NunitoSans_7pt-BlackItalic.ttf in Resources */,
+				D11E06B22D75BC360005FAAD /* NunitoSans_7pt-LightItalic.ttf in Resources */,
+				D11E06202D75BC360005FAAD /* NunitoSans_10pt-Bold.ttf in Resources */,
+				D11E063C2D75BC360005FAAD /* NunitoSans_10pt-SemiBoldItalic.ttf in Resources */,
+				D11E05682D75BA500005FAAD /* nunito-sans-latin-400-normal.otf in Resources */,
+				D11E03B32D71EF090005FAAD /* Main.storyboard in Resources */,
+				D11E06AA2D75BC360005FAAD /* NunitoSans_7pt_Expanded-SemiBoldItalic.ttf in Resources */,
+				D11E06182D75BC360005FAAD /* NunitoSans_7pt_Expanded-Regular.ttf in Resources */,
+				D11E06572D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBold.ttf in Resources */,
+				D11E068E2D75BC360005FAAD /* NunitoSans_7pt_Condensed-BoldItalic.ttf in Resources */,
+				D11E06282D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-Medium.ttf in Resources */,
+				D11E06552D75BC360005FAAD /* NunitoSans_10pt-BoldItalic.ttf in Resources */,
+				D11E056D2D75BBA40005FAAD /* nunito-sans-latin-700-italic.ttf in Resources */,
+				D11E06422D75BC360005FAAD /* NunitoSans_10pt-Light.ttf in Resources */,
+				D11E06A02D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-LightItalic.ttf in Resources */,
+				D11E06732D75BC360005FAAD /* NunitoSans_10pt_Expanded-MediumItalic.ttf in Resources */,
+				D11E063A2D75BC360005FAAD /* NunitoSans_10pt_Condensed-LightItalic.ttf in Resources */,
+				D11E069D2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				D11E06942D75BC360005FAAD /* NunitoSans_10pt_Condensed-ExtraLightItalic.ttf in Resources */,
+				D11E065F2D75BC360005FAAD /* NunitoSans_10pt-Italic.ttf in Resources */,
+				D11E06962D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-ExtraBoldItalic.ttf in Resources */,
+				D11E068C2D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-Medium.ttf in Resources */,
+				D11E062C2D75BC360005FAAD /* NunitoSans_10pt_Condensed-SemiBoldItalic.ttf in Resources */,
+				D11E067C2D75BC360005FAAD /* NunitoSans_10pt-ExtraLightItalic.ttf in Resources */,
+				D11E067E2D75BC360005FAAD /* NunitoSans_10pt_SemiExpanded-ExtraLight.ttf in Resources */,
+				D11E05672D75BA500005FAAD /* nunito-sans-latin-700-normal.otf in Resources */,
+				D11E068B2D75BC360005FAAD /* NunitoSans_7pt-ExtraBoldItalic.ttf in Resources */,
+				D11E06B72D75BC360005FAAD /* NunitoSans_10pt-Black.ttf in Resources */,
+				D11E06432D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-SemiBoldItalic.ttf in Resources */,
+				D11E06672D75BC360005FAAD /* NunitoSans_7pt_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				D11E069B2D75BC360005FAAD /* NunitoSans_7pt_SemiExpanded-BoldItalic.ttf in Resources */,
+				D11E06852D75BC360005FAAD /* NunitoSans_7pt_Condensed-SemiBold.ttf in Resources */,
+				D11E06662D75BC360005FAAD /* NunitoSans_7pt_Condensed-MediumItalic.ttf in Resources */,
+				D11E06272D75BC360005FAAD /* NunitoSans_10pt_SemiCondensed-ExtraBold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D11E03A42D71EF090005FAAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D11E055C2D758B080005FAAD /* QuoteCell.swift in Sources */,
+				D11E05572D7480AA0005FAAD /* CollectShareVC.swift in Sources */,
+				D11E05422D7452790005FAAD /* SettingsVC.swift in Sources */,
+				D11E05642D75B15F0005FAAD /* RandomizeAlertVC.swift in Sources */,
+				D11E03B02D71EF090005FAAD /* InitialVC.swift in Sources */,
+				D11E05492D7455360005FAAD /* FontManager.swift in Sources */,
+				D11E053E2D74525F0005FAAD /* QuotesVC.swift in Sources */,
+				D11E05522D7474340005FAAD /* CoreDataManager.swift in Sources */,
+				D11E05622D75A7F90005FAAD /* HistoryManager.swift in Sources */,
+				D11E053A2D7452370005FAAD /* HomeVC.swift in Sources */,
+				D11E05472D7454870005FAAD /* MyColors.swift in Sources */,
+				D11E03B62D71EF090005FAAD /* TestApp.xcdatamodeld in Sources */,
+				D11E053C2D7452510005FAAD /* ProfitabilityVC.swift in Sources */,
+				D11E03AC2D71EF090005FAAD /* AppDelegate.swift in Sources */,
+				D11E05502D7472110005FAAD /* Share.swift in Sources */,
+				D11E05382D744CC20005FAAD /* UserDataConfiguration.swift in Sources */,
+				D11E05602D75A7B70005FAAD /* History.swift in Sources */,
+				D11E055E2D758DA00005FAAD /* Quotes.swift in Sources */,
+				D11E05402D74526E0005FAAD /* PiggyBankVC.swift in Sources */,
+				D11E03AE2D71EF090005FAAD /* SceneDelegate.swift in Sources */,
+				D11E05452D7452C70005FAAD /* TabBarController.swift in Sources */,
+				D11E05552D7474730005FAAD /* Shares.swift in Sources */,
+				D11E05242D7395470005FAAD /* SettingAccountVC.swift in Sources */,
+				D11E054E2D746EFE0005FAAD /* ShareCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		D11E03B12D71EF090005FAAD /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D11E03B22D71EF090005FAAD /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		D11E03B92D71EF0B0005FAAD /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D11E03BA2D71EF0B0005FAAD /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D11E03BD2D71EF0B0005FAAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D11E03BE2D71EF0B0005FAAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D11E03C02D71EF0B0005FAAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8D76JL7GUZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TestApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.behruznorov.TestApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D11E03C12D71EF0B0005FAAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8D76JL7GUZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TestApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.behruznorov.TestApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D11E03A32D71EF090005FAAD /* Build configuration list for PBXProject "TestApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D11E03BD2D71EF0B0005FAAD /* Debug */,
+				D11E03BE2D71EF0B0005FAAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D11E03BF2D71EF0B0005FAAD /* Build configuration list for PBXNativeTarget "TestApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D11E03C02D71EF0B0005FAAD /* Debug */,
+				D11E03C12D71EF0B0005FAAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D11E05582D7572E70005FAAD /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D11E05592D7572E70005FAAD /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D11E05582D7572E70005FAAD /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		D11E03B42D71EF090005FAAD /* TestApp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				D11E03B52D71EF090005FAAD /* TestApp.xcdatamodel */,
+			);
+			currentVersion = D11E03B52D71EF090005FAAD /* TestApp.xcdatamodel */;
+			path = TestApp.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = D11E03A02D71EF090005FAAD /* Project object */;
+}
